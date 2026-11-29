@@ -1,11 +1,11 @@
 {
- "updated": "29 Nov 2026, 14.55 WITA",
- "updatedIso": "2026-11-29T14:55:37.638202+08:00",
+ "updated": "29 Nov 2026, 20.50 WITA",
+ "updatedIso": "2026-11-29T20:50:20.260368+08:00",
  "channel": {
   "title": "Story Gym",
   "subscribers": 33,
-  "views": 12456,
-  "videos": 13
+  "views": 12507,
+  "videos": 14
  },
  "videos": [
   {
@@ -69,7 +69,7 @@
    "published": "2026-11-26T10:00:19Z",
    "seconds": 31,
    "short": true,
-   "views": 1228,
+   "views": 1229,
    "likes": 9,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/2WVpB6LakKY"
@@ -102,7 +102,7 @@
    "published": "2026-11-23T03:17:59Z",
    "seconds": 33,
    "short": true,
-   "views": 747,
+   "views": 748,
    "likes": 15,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/TKcK_vzxNUE"
@@ -135,7 +135,7 @@
    "published": "2026-11-28T10:00:37Z",
    "seconds": 47,
    "short": true,
-   "views": 157,
+   "views": 162,
    "likes": 1,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/JUk_pa2fZKg"
@@ -150,6 +150,17 @@
    "likes": 0,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/ozXRkPvyQuA"
+  },
+  {
+   "id": "eFwF2Bc6a-E",
+   "title": "Latihan Bareng Atlet Binaraga PBFI Makassar 🔥",
+   "published": "2026-11-29T10:00:21Z",
+   "seconds": 90,
+   "short": true,
+   "views": 44,
+   "likes": 1,
+   "comments": 0,
+   "url": "https://www.youtube.com/shorts/eFwF2Bc6a-E"
   }
  ],
  "comments": [
