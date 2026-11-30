@@ -1,11 +1,11 @@
 {
- "updated": "30 Nov 2026, 21.00 WITA",
- "updatedIso": "2026-11-30T21:00:22.837800+08:00",
+ "updated": "01 Dec 2026, 02.56 WITA",
+ "updatedIso": "2026-12-01T02:56:46.558892+08:00",
  "channel": {
   "title": "Story Gym",
   "subscribers": 33,
-  "views": 12611,
-  "videos": 14
+  "views": 12705,
+  "videos": 15
  },
  "videos": [
   {
@@ -14,7 +14,7 @@
    "published": "2026-11-23T03:11:27Z",
    "seconds": 15,
    "short": true,
-   "views": 1479,
+   "views": 1481,
    "likes": 21,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/sebzOPSGi78"
@@ -25,7 +25,7 @@
    "published": "2026-11-23T03:16:39Z",
    "seconds": 17,
    "short": true,
-   "views": 1363,
+   "views": 1365,
    "likes": 14,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/oaovscdKe8Q"
@@ -36,7 +36,7 @@
    "published": "2026-11-23T03:09:58Z",
    "seconds": 53,
    "short": true,
-   "views": 1340,
+   "views": 1342,
    "likes": 18,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/mU2DdcmQNro"
@@ -47,7 +47,7 @@
    "published": "2026-11-24T10:00:16Z",
    "seconds": 27,
    "short": true,
-   "views": 1318,
+   "views": 1319,
    "likes": 7,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/BUjt4R2TYUg"
@@ -58,7 +58,7 @@
    "published": "2026-11-23T03:19:46Z",
    "seconds": 17,
    "short": true,
-   "views": 1235,
+   "views": 1236,
    "likes": 13,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/DHWmpV2cvpY"
@@ -69,7 +69,7 @@
    "published": "2026-11-26T10:00:19Z",
    "seconds": 31,
    "short": true,
-   "views": 1232,
+   "views": 1233,
    "likes": 9,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/2WVpB6LakKY"
@@ -80,7 +80,7 @@
    "published": "2026-11-25T10:00:21Z",
    "seconds": 50,
    "short": true,
-   "views": 1191,
+   "views": 1192,
    "likes": 4,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/rsAN-6hkjwY"
@@ -91,7 +91,7 @@
    "published": "2026-11-23T03:12:42Z",
    "seconds": 40,
    "short": true,
-   "views": 981,
+   "views": 982,
    "likes": 13,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/L1ja-siMfY8"
@@ -102,7 +102,7 @@
    "published": "2026-11-23T03:17:59Z",
    "seconds": 33,
    "short": true,
-   "views": 748,
+   "views": 749,
    "likes": 15,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/TKcK_vzxNUE"
@@ -113,7 +113,7 @@
    "published": "2026-11-23T03:13:58Z",
    "seconds": 20,
    "short": true,
-   "views": 673,
+   "views": 674,
    "likes": 15,
    "comments": 2,
    "url": "https://www.youtube.com/shorts/Mf3SelH-zFo"
@@ -124,7 +124,7 @@
    "published": "2026-11-23T03:15:11Z",
    "seconds": 56,
    "short": true,
-   "views": 664,
+   "views": 665,
    "likes": 18,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/SG2hVU1JtNY"
@@ -135,21 +135,10 @@
    "published": "2026-11-28T10:00:37Z",
    "seconds": 47,
    "short": true,
-   "views": 166,
+   "views": 167,
    "likes": 1,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/JUk_pa2fZKg"
-  },
-  {
-   "id": "ozXRkPvyQuA",
-   "title": "Kenapa Tempat Latihan Itu Penting? Intip Story Gym Makassar",
-   "published": "2026-11-27T10:00:12Z",
-   "seconds": 39,
-   "short": true,
-   "views": 100,
-   "likes": 0,
-   "comments": 0,
-   "url": "https://www.youtube.com/shorts/ozXRkPvyQuA"
   },
   {
    "id": "NoodeDCGHeo",
@@ -157,10 +146,21 @@
    "published": "2026-11-30T10:00:29Z",
    "seconds": 69,
    "short": true,
-   "views": 64,
+   "views": 138,
    "likes": 1,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/NoodeDCGHeo"
+  },
+  {
+   "id": "ozXRkPvyQuA",
+   "title": "Kenapa Tempat Latihan Itu Penting? Intip Story Gym Makassar",
+   "published": "2026-11-27T10:00:12Z",
+   "seconds": 39,
+   "short": true,
+   "views": 101,
+   "likes": 0,
+   "comments": 0,
+   "url": "https://www.youtube.com/shorts/ozXRkPvyQuA"
   },
   {
    "id": "eFwF2Bc6a-E",
@@ -168,7 +168,7 @@
    "published": "2026-11-29T10:00:21Z",
    "seconds": 90,
    "short": true,
-   "views": 57,
+   "views": 61,
    "likes": 1,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/eFwF2Bc6a-E"
