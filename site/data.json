@@ -1,11 +1,11 @@
 {
- "updated": "01 Dec 2026, 09.17 WITA",
- "updatedIso": "2026-12-01T09:17:45.713208+08:00",
+ "updated": "01 Dec 2026, 16.14 WITA",
+ "updatedIso": "2026-12-01T16:14:27.216416+08:00",
  "channel": {
   "title": "Story Gym",
   "subscribers": 33,
-  "views": 12722,
-  "videos": 15
+  "views": 12844,
+  "videos": 16
  },
  "videos": [
   {
@@ -130,6 +130,17 @@
    "url": "https://www.youtube.com/shorts/SG2hVU1JtNY"
   },
   {
+   "id": "NoodeDCGHeo",
+   "title": "Sering Lemas Pas Gym? Bisa Jadi Ini Penyebabnya",
+   "published": "2026-11-30T10:00:29Z",
+   "seconds": 69,
+   "short": true,
+   "views": 169,
+   "likes": 2,
+   "comments": 0,
+   "url": "https://www.youtube.com/shorts/NoodeDCGHeo"
+  },
+  {
    "id": "JUk_pa2fZKg",
    "title": "Leg Day Routine untuk Pemula bareng Coach Ilman 🦵🔥",
    "published": "2026-11-28T10:00:37Z",
@@ -139,17 +150,6 @@
    "likes": 1,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/JUk_pa2fZKg"
-  },
-  {
-   "id": "NoodeDCGHeo",
-   "title": "Sering Lemas Pas Gym? Bisa Jadi Ini Penyebabnya",
-   "published": "2026-11-30T10:00:29Z",
-   "seconds": 69,
-   "short": true,
-   "views": 147,
-   "likes": 1,
-   "comments": 0,
-   "url": "https://www.youtube.com/shorts/NoodeDCGHeo"
   },
   {
    "id": "ozXRkPvyQuA",
@@ -163,12 +163,23 @@
    "url": "https://www.youtube.com/shorts/ozXRkPvyQuA"
   },
   {
+   "id": "cBExc0Z5CEA",
+   "title": "Cari Gym Nyaman di Makassar? Ini Isi Story Gym 💪",
+   "published": "2026-12-01T05:00:04Z",
+   "seconds": 24,
+   "short": true,
+   "views": 97,
+   "likes": 1,
+   "comments": 0,
+   "url": "https://www.youtube.com/shorts/cBExc0Z5CEA"
+  },
+  {
    "id": "eFwF2Bc6a-E",
    "title": "Latihan Bareng Atlet Binaraga PBFI Makassar 🔥",
    "published": "2026-11-29T10:00:21Z",
    "seconds": 90,
    "short": true,
-   "views": 64,
+   "views": 67,
    "likes": 1,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/eFwF2Bc6a-E"
