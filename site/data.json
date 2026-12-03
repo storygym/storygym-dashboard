@@ -1,11 +1,11 @@
 {
- "updated": "03 Dec 2026, 16.14 WITA",
- "updatedIso": "2026-12-03T16:14:07.951572+08:00",
+ "updated": "03 Dec 2026, 21.55 WITA",
+ "updatedIso": "2026-12-03T21:55:25.963900+08:00",
  "channel": {
   "title": "Story Gym",
   "subscribers": 33,
-  "views": 13735,
-  "videos": 18
+  "views": 13763,
+  "videos": 19
  },
  "videos": [
   {
@@ -36,7 +36,7 @@
    "published": "2026-11-23T03:09:58Z",
    "seconds": 53,
    "short": true,
-   "views": 1349,
+   "views": 1352,
    "likes": 18,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/mU2DdcmQNro"
@@ -108,6 +108,17 @@
    "url": "https://www.youtube.com/shorts/TKcK_vzxNUE"
   },
   {
+   "id": "_N_W54xgWe8",
+   "title": "Disiplin. Dedikasi. Transformasi. ⚡ Story Gym Makassar",
+   "published": "2026-12-01T10:00:03Z",
+   "seconds": 11,
+   "short": true,
+   "views": 684,
+   "likes": 1,
+   "comments": 0,
+   "url": "https://www.youtube.com/shorts/_N_W54xgWe8"
+  },
+  {
    "id": "Mf3SelH-zFo",
    "title": "Plot Twist di Gym: \"Alatnya Lagi Dipakai\" 😂 #shorts",
    "published": "2026-11-23T03:13:58Z",
@@ -128,17 +139,6 @@
    "likes": 18,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/SG2hVU1JtNY"
-  },
-  {
-   "id": "_N_W54xgWe8",
-   "title": "Disiplin. Dedikasi. Transformasi. ⚡ Story Gym Makassar",
-   "published": "2026-12-01T10:00:03Z",
-   "seconds": 11,
-   "short": true,
-   "views": 667,
-   "likes": 1,
-   "comments": 0,
-   "url": "https://www.youtube.com/shorts/_N_W54xgWe8"
   },
   {
    "id": "NoodeDCGHeo",
@@ -185,6 +185,17 @@
    "url": "https://www.youtube.com/shorts/ozXRkPvyQuA"
   },
   {
+   "id": "gLyLA04Ek0I",
+   "title": "Persiapan PORPROV: Atlet PBFI Makassar Latihan di Story Gym 🏆",
+   "published": "2026-12-02T10:00:17Z",
+   "seconds": 107,
+   "short": true,
+   "views": 73,
+   "likes": 2,
+   "comments": 0,
+   "url": "https://www.youtube.com/shorts/gLyLA04Ek0I"
+  },
+  {
    "id": "eFwF2Bc6a-E",
    "title": "Latihan Bareng Atlet Binaraga PBFI Makassar 🔥",
    "published": "2026-11-29T10:00:21Z",
@@ -196,15 +207,15 @@
    "url": "https://www.youtube.com/shorts/eFwF2Bc6a-E"
   },
   {
-   "id": "gLyLA04Ek0I",
-   "title": "Persiapan PORPROV: Atlet PBFI Makassar Latihan di Story Gym 🏆",
-   "published": "2026-12-02T10:00:17Z",
-   "seconds": 107,
+   "id": "GElu3-tuIq8",
+   "title": "Coach Story Gym Raih Emas Porprov Sulsel 2026 🥇",
+   "published": "2026-12-03T10:00:22Z",
+   "seconds": 69,
    "short": true,
-   "views": 71,
-   "likes": 1,
+   "views": 6,
+   "likes": 0,
    "comments": 0,
-   "url": "https://www.youtube.com/shorts/gLyLA04Ek0I"
+   "url": "https://www.youtube.com/shorts/GElu3-tuIq8"
   }
  ],
  "comments": [
