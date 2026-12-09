@@ -1,10 +1,10 @@
 {
- "updated": "09 Dec 2026, 15.34 WITA",
- "updatedIso": "2026-12-09T15:34:46.420124+08:00",
+ "updated": "09 Dec 2026, 21.21 WITA",
+ "updatedIso": "2026-12-09T21:21:03.687473+08:00",
  "channel": {
   "title": "Story Gym",
   "subscribers": 34,
-  "views": 13881,
+  "views": 13888,
   "videos": 19
  },
  "videos": [
@@ -14,10 +14,21 @@
    "published": "2026-11-23T03:11:27Z",
    "seconds": 15,
    "short": true,
-   "views": 1481,
+   "views": 1482,
    "likes": 21,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/sebzOPSGi78"
+  },
+  {
+   "id": "mU2DdcmQNro",
+   "title": "Jadwal Gym 5x Seminggu untuk Pemula (Push Pull Legs) 💪 #shorts",
+   "published": "2026-11-23T03:09:58Z",
+   "seconds": 53,
+   "short": true,
+   "views": 1367,
+   "likes": 18,
+   "comments": 0,
+   "url": "https://www.youtube.com/shorts/mU2DdcmQNro"
   },
   {
    "id": "oaovscdKe8Q",
@@ -29,17 +40,6 @@
    "likes": 14,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/oaovscdKe8Q"
-  },
-  {
-   "id": "mU2DdcmQNro",
-   "title": "Jadwal Gym 5x Seminggu untuk Pemula (Push Pull Legs) 💪 #shorts",
-   "published": "2026-11-23T03:09:58Z",
-   "seconds": 53,
-   "short": true,
-   "views": 1366,
-   "likes": 18,
-   "comments": 0,
-   "url": "https://www.youtube.com/shorts/mU2DdcmQNro"
   },
   {
    "id": "BUjt4R2TYUg",
@@ -69,7 +69,7 @@
    "published": "2026-11-26T10:00:19Z",
    "seconds": 31,
    "short": true,
-   "views": 1233,
+   "views": 1235,
    "likes": 9,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/2WVpB6LakKY"
@@ -168,7 +168,7 @@
    "published": "2026-12-01T05:00:04Z",
    "seconds": 24,
    "short": true,
-   "views": 120,
+   "views": 122,
    "likes": 1,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/cBExc0Z5CEA"
@@ -212,7 +212,7 @@
    "published": "2026-12-03T10:00:22Z",
    "seconds": 69,
    "short": true,
-   "views": 66,
+   "views": 67,
    "likes": 0,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/GElu3-tuIq8"
