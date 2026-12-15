@@ -1,10 +1,10 @@
 {
- "updated": "15 Dec 2026, 15.39 WITA",
- "updatedIso": "2026-12-15T15:39:34.434441+08:00",
+ "updated": "15 Dec 2026, 21.23 WITA",
+ "updatedIso": "2026-12-15T21:23:26.552194+08:00",
  "channel": {
   "title": "Story Gym",
   "subscribers": 34,
-  "views": 13980,
+  "views": 13989,
   "videos": 19
  },
  "videos": [
@@ -14,7 +14,7 @@
    "published": "2026-11-23T03:11:27Z",
    "seconds": 15,
    "short": true,
-   "views": 1485,
+   "views": 1486,
    "likes": 21,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/sebzOPSGi78"
@@ -25,7 +25,7 @@
    "published": "2026-11-23T03:09:58Z",
    "seconds": 53,
    "short": true,
-   "views": 1395,
+   "views": 1398,
    "likes": 18,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/mU2DdcmQNro"
@@ -113,7 +113,7 @@
    "published": "2026-12-01T10:00:03Z",
    "seconds": 11,
    "short": true,
-   "views": 692,
+   "views": 693,
    "likes": 1,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/_N_W54xgWe8"
@@ -174,6 +174,17 @@
    "url": "https://www.youtube.com/shorts/cBExc0Z5CEA"
   },
   {
+   "id": "gLyLA04Ek0I",
+   "title": "Persiapan PORPROV: Atlet PBFI Makassar Latihan di Story Gym 🏆",
+   "published": "2026-12-02T10:00:17Z",
+   "seconds": 107,
+   "short": true,
+   "views": 109,
+   "likes": 2,
+   "comments": 0,
+   "url": "https://www.youtube.com/shorts/gLyLA04Ek0I"
+  },
+  {
    "id": "ozXRkPvyQuA",
    "title": "Kenapa Tempat Latihan Itu Penting? Intip Story Gym Makassar",
    "published": "2026-11-27T10:00:12Z",
@@ -183,17 +194,6 @@
    "likes": 0,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/ozXRkPvyQuA"
-  },
-  {
-   "id": "gLyLA04Ek0I",
-   "title": "Persiapan PORPROV: Atlet PBFI Makassar Latihan di Story Gym 🏆",
-   "published": "2026-12-02T10:00:17Z",
-   "seconds": 107,
-   "short": true,
-   "views": 105,
-   "likes": 2,
-   "comments": 0,
-   "url": "https://www.youtube.com/shorts/gLyLA04Ek0I"
   },
   {
    "id": "eFwF2Bc6a-E",
