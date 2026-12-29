@@ -1,0 +1,448 @@
+{
+ "events": [
+  {
+   "agent": "dimas",
+   "time": "2026-12-29T03:03:34Z",
+   "level": "warn",
+   "text": "25 video diolah: 16 siap tayang 30 Des-14 Jan pukul 18.00, 9 disimpan (musiman, izin, harga lama). Menunggu persetujuan pemilik.",
+   "queue": 16
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-29T01:51:00Z",
+   "level": "warn",
+   "text": "1 Reels baru diunduh (DhaJgXxt_Pm) lewat browser bawaan. Chrome masih putus, bank Reels habis, slot 18.00 masih kurang 6 video dari Instagram."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-29T01:49:08Z",
+   "level": "error",
+   "text": "Percobaan ulang gagal: Claude in Chrome masih tidak tersambung. Instagram belum dicek, tidak ada Reels diunduh."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-29T01:48:39Z",
+   "level": "error",
+   "text": "Gagal cek Instagram: ekstensi Claude in Chrome tidak tersambung. 0 Reels diunduh. Jadwal 18.00 tujuh hari ke depan kosong dan stok bank habis."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-28T06:25:11Z",
+   "level": "error",
+   "text": "Claude in Chrome tidak tersambung, Instagram belum dicek dan tidak ada Reels diunduh. Bank Reels kosong, slot 18.00 7 hari ke depan juga kosong."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-26T01:51:38Z",
+   "level": "error",
+   "text": "Chrome tidak tersambung, Instagram belum dicek dan 0 Reels diunduh. Slot Shorts 18.00 kosong 7 hari ke depan dan stok bank habis."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-23T00:33:38Z",
+   "level": "error",
+   "text": "Gagal: Claude in Chrome tidak tersambung, Instagram tidak dicek. Kebutuhan 7 slot Shorts 18.00 kosong & tidak ada Reels bank tersisa."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-22T05:52:49Z",
+   "level": "error",
+   "text": "Claude in Chrome tidak tersambung; Reels Instagram tidak bisa dicek/diunduh. Kebutuhan 7 slot 18.00 (22–28 Des kosong), bank habis."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-21T02:25:08Z",
+   "level": "error",
+   "text": "Gagal: Claude in Chrome tidak tersambung, Instagram tidak bisa dicek. Slot Shorts 18.00 untuk 7 hari ke depan kosong (butuh 7) dan bank Reels habis."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-18T01:37:17Z",
+   "level": "warn",
+   "text": "Tidak ada Reels baru & stok bank habis; slot Shorts 18.00 untuk 7 hari ke depan masih kosong (butuh 7), tidak ada yang diunduh."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-17T03:29:37Z",
+   "level": "warn",
+   "text": "Tidak ada Reels baru dan bank kosong; 0 diunduh. Slot Shorts 18.00 untuk 17-23 Des masih kosong 7, perlu Reels baru dari pemilik."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-16T01:18:26Z",
+   "level": "warn",
+   "text": "Tidak ada Reels baru di @storygym.official dan bank Reels habis; slot Shorts 18.00 untuk 7 hari ke depan kosong (butuh 7), tidak ada yang diunduh."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-15T05:14:03Z",
+   "level": "warn",
+   "text": "Tidak ada Reels baru di @storygym.official dan bank kosong; slot Shorts 18.00 untuk 7 hari ke depan (15–21 Des) belum terisi, 0 video diunduh."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-14T01:05:26Z",
+   "level": "warn",
+   "text": "Tidak ada Reels baru & bank Reels habis; slot Shorts 18.00 untuk 14–20 Des masih kosong (butuh 7). Perlu Reels baru dari pemilik."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-10T13:24:44Z",
+   "level": "warn",
+   "text": "Tidak ada Reels baru di @storygym.official dan stok bank habis; 0 diunduh, padahal slot 18.00 untuk 7 hari ke depan masih kosong semua."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-10T01:18:03Z",
+   "level": "warn",
+   "text": "Tidak ada Reels baru & bank kosong; 0 diunduh. Slot Shorts 18.00 untuk 10-16 Des masih kosong (butuh 7), perlu konten baru di IG."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-08T23:38:22Z",
+   "level": "warn",
+   "text": "1 Reels baru diunduh (DgrKT9vNo_M, Coach Kapten medali Porprov & Kejurnas); butuh 7 slot 18.00, bank kosong - kurang 6 konten."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-08T00:04:36Z",
+   "level": "warn",
+   "text": "Tidak ada Reels baru & bank kosong, 0 diunduh. Jadwal_Tayang belum punya slot 18.00 untuk 8-14 Des; antrian bergantung pada stok di 04_Rekaman/Baru."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-07T00:48:02Z",
+   "level": "warn",
+   "text": "Tidak ada Reels baru di IG dan bank kosong; 0 diunduh, padahal 7 slot Shorts 18.00 (7-13 Des) belum terisi. Perlu Reels baru/konten pengganti."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-05T13:12:27Z",
+   "level": "warn",
+   "text": "Tidak ada Reels baru di @storygym.official dan stok bank habis; 0 diunduh, padahal 7 slot Shorts 18.00 (5-11 Des) masih kosong."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-04T13:26:55Z",
+   "level": "warn",
+   "text": "Tidak ada Reels baru di @storygym.official dan stok bank sudah habis; 0 diunduh. Slot Shorts 18.00 7 hari ke depan masih kosong (butuh 7)."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-04T02:33:08Z",
+   "level": "warn",
+   "text": "Tak ada Reels baru; 5 Reels bank diunduh (2 musiman), 1 dilewati (4 dtk). Bank IG kini habis, butuh 7 slot: perlu Reels baru dari pemilik."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-03T08:43:48Z",
+   "level": "ok",
+   "text": "Tidak ada Reels baru; 6 Reels bank diunduh ke 04_Rekaman/Baru (1 musiman Ramadhan: DVyAMHVgafc). Sisa bank 6."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-12-02T01:17:53Z",
+   "level": "warn",
+   "text": "Tidak ada Reels baru. Bank tidak diambil: 04_Rekaman/Baru masih berisi 12 video belum diproses, jadwal 18.00 hanya terisi s.d. 3 Des. Cek Agent Penulis."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-11-30T13:02:42Z",
+   "level": "warn",
+   "text": "Tidak ada Reels baru. Bank tidak diambil: 12 video menumpuk di 04_Rekaman\\Baru belum diproses Agent Penulis (sudah cukup untuk 4 slot kosong 4-7 Des)."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-11-30T01:01:52Z",
+   "level": "ok",
+   "text": "Tidak ada Reels baru; 5 Reels bank diunduh ke 04_Rekaman/Baru (2 musiman Ramadhan perlu Disimpan), 3 siap mengisi slot 18.00 yang kosong."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-11-28T13:05:36Z",
+   "level": "ok",
+   "text": "Tidak ada Reels baru. Ambil 4 dari bank: DcQHNlTBKnM, DXgA_RrkZLy (siap pakai) + DcL-kyYhH-W (17 Agustus) & DWERfHTAaAT (Ramadhan) ditandai musiman."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-11-27T17:15:27Z",
+   "level": "ok",
+   "text": "Tidak ada Reels baru; 2 Reels bank diunduh ke 04_Rekaman\\Baru: DaJn7_jhBbs (bench press) & DXYvhtAgTfe (dada flat)."
+  },
+  {
+   "agent": "rani",
+   "time": "2026-11-27T02:06:41Z",
+   "level": "ok",
+   "text": "1 Reels baru (DgMuIOKt94t, promo paket membership & PT) diunduh ke 04_Rekaman\\Baru; antrian 18.00 sudah 6/7, kebutuhan terpenuhi."
+  },
+  {
+   "agent": "dimas",
+   "time": "2026-11-26T14:41:12Z",
+   "level": "ok",
+   "text": "Tidak ada video baru; semua entri di _info.json sudah bermetadata.",
+   "queue": 0
+  },
+  {
+   "agent": "sari",
+   "time": "2026-11-26T12:03:28Z",
+   "level": "ok",
+   "text": "Tidak ada komentar baru; inbox 'Belum direspons' kosong, log pengecekan dicatat."
+  },
+  {
+   "agent": "sari",
+   "time": "2026-11-26T10:39:37Z",
+   "level": "ok",
+   "text": "Tidak ada komentar baru yang belum direspons di YouTube Studio; tidak ada draf baru."
+  },
+  {
+   "agent": "gita",
+   "dataTime": "2026-11-25T02:50:09.138328+08:00",
+   "kpi": {
+    "subs": 30,
+    "views": 9551
+   },
+   "level": "error",
+   "text": "Run #16 failure; 30 subscriber, 9551 penayangan",
+   "time": "2026-11-26T00:03:40Z"
+  },
+  {
+   "agent": "sari",
+   "level": "ok",
+   "text": "Tidak ada komentar baru yang belum direspons di YouTube Studio; tidak ada draf baru.",
+   "time": "2026-11-26T00:03:40Z"
+  },
+  {
+   "agent": "dimas",
+   "level": "ok",
+   "queue": 0,
+   "text": "Tidak ada video baru; semua entri _info.json sudah bermetadata.",
+   "time": "2026-11-25T14:11:40Z"
+  },
+  {
+   "agent": "bayu",
+   "level": "ok",
+   "queue": 0,
+   "text": "Short orisinal pertama (Cari Gym Nyaman di Makassar?) terjadwal 1 Des 12.00 WITA, lolos cek hak cipta. Antrian Siap kosong.",
+   "time": "2026-11-25T13:52:41Z"
+  },
+  {
+   "agent": "rani",
+   "level": "ok",
+   "text": "Tidak ada Reels baru di @storygym.official; 7 slot Shorts ke depan sudah Terjadwal, jadi tidak ada unduhan. lastChecked diperbarui.",
+   "time": "2026-11-25T13:01:56Z"
+  },
+  {
+   "agent": "gita",
+   "dataTime": "2026-11-25T02:50:09.138328+08:00",
+   "kpi": {
+    "subs": 30,
+    "views": 9551
+   },
+   "level": "error",
+   "text": "Run #14 failure; 30 subscriber, 9551 penayangan",
+   "time": "2026-11-25T12:03:13Z"
+  },
+  {
+   "agent": "sari",
+   "level": "ok",
+   "text": "Tidak ada komentar baru (filter Belum direspons kosong); tidak ada draf balasan yang perlu dibuat.",
+   "time": "2026-11-25T12:03:13Z"
+  },
+  {
+   "agent": "gita",
+   "dataTime": "2026-11-25T02:50:09.138328+08:00",
+   "kpi": {
+    "subs": 30,
+    "views": 9551
+   },
+   "level": "error",
+   "text": "Run #14 failure; 30 subscriber, 9551 penayangan",
+   "time": "2026-11-25T08:26:37Z"
+  },
+  {
+   "agent": "sari",
+   "level": "ok",
+   "text": "Tidak ada komentar baru (filter Belum direspons kosong); tidak ada draf balasan baru.",
+   "time": "2026-11-25T08:26:37Z"
+  },
+  {
+   "agent": "gita",
+   "dataTime": "2026-11-25T02:50:09.138328+08:00",
+   "kpi": {
+    "subs": 30,
+    "views": 9551
+   },
+   "level": "ok",
+   "text": "Run #12 success; 30 subscriber, 9551 penayangan",
+   "time": "2026-11-25T00:02:47Z"
+  },
+  {
+   "agent": "sari",
+   "level": "ok",
+   "text": "Tidak ada komentar baru di inbox 'Belum direspons'; log pengecekan ditambahkan ke Draf_Balasan_Komentar.md.",
+   "time": "2026-11-25T00:02:47Z"
+  },
+  {
+   "agent": "dimas",
+   "level": "ok",
+   "queue": 0,
+   "text": "Tidak ada video baru; semua entri _info.json sudah bermetadata. Antrian Siap: 0.",
+   "time": "2026-11-24T14:13:40Z"
+  },
+  {
+   "agent": "rani",
+   "level": "ok",
+   "text": "Tidak ada Reels baru di @storygym.official; slot Shorts 7 hari ke depan sudah penuh (7 Terjadwal), jadi tidak ada yang diunduh.",
+   "time": "2026-11-24T13:56:00Z"
+  },
+  {
+   "agent": "gita",
+   "dataTime": "2026-11-24T21:01:31.880023+08:00",
+   "kpi": {
+    "subs": 30,
+    "views": 8900
+   },
+   "level": "ok",
+   "text": "Run #11 success; 30 subscriber, 8900 penayangan",
+   "time": "2026-11-24T13:55:54Z"
+  },
+  {
+   "agent": "sari",
+   "level": "ok",
+   "text": "Tidak ada komentar baru; inbox \"Belum direspons\" kosong, tidak ada draf balasan baru.",
+   "time": "2026-11-24T13:55:54Z"
+  },
+  {
+   "agent": "bayu",
+   "level": "ok",
+   "queue": 0,
+   "text": "Short Coach Appy (emas Porprov) terjadwal 3 Des 18.00 WITA, lolos cek hak cipta. Antrian Siap kosong; jadwal terisi sampai 3 Des.",
+   "time": "2026-11-24T08:11:24Z"
+  },
+  {
+   "agent": "gita",
+   "dataTime": "2026-11-24T14:59:56.266216+08:00",
+   "kpi": {
+    "subs": 20,
+    "views": 3561
+   },
+   "level": "ok",
+   "text": "Run #10 success; 20 subscriber, 3561 penayangan",
+   "time": "2026-11-24T08:03:32Z"
+  },
+  {
+   "agent": "sari",
+   "level": "error",
+   "text": "Gagal baca komentar: YouTube Studio menolak akses (\"Anda tidak diizinkan\") di Browser 1 dan Browser 2. Perlu login akun pemilik channel.",
+   "time": "2026-11-24T08:03:32Z"
+  },
+  {
+   "agent": "bayu",
+   "level": "ok",
+   "queue": 1,
+   "text": "8 Shorts terjadwal 25 Nov–2 Des pukul 18.00 WITA, semua lolos cek hak cipta. Tersisa 1 Siap (Coach Appy, 3 Des) menunggu persetujuan.",
+   "time": "2026-11-24T07:44:53Z"
+  },
+  {
+   "agent": "gita",
+   "dataTime": "2026-11-24T14:59:56.266216+08:00",
+   "kpi": {
+    "subs": 20,
+    "views": 3561
+   },
+   "level": "ok",
+   "text": "Run #10 success; 20 subscriber, 3561 penayangan",
+   "time": "2026-11-24T07:08:37Z"
+  },
+  {
+   "agent": "sari",
+   "level": "error",
+   "text": "Gagal baca inbox komentar: Browser 1 & 2 sama-sama 'Anda tidak diizinkan' di YouTube Studio. Perlu login akun pemilik channel.",
+   "time": "2026-11-24T07:08:37Z"
+  },
+  {
+   "agent": "gita",
+   "dataTime": "2026-11-24T02:51:57.359104+08:00",
+   "kpi": {
+    "subs": 20,
+    "views": 3537
+   },
+   "level": "ok",
+   "text": "Run #8 success; 20 subscriber, 3537 penayangan",
+   "time": "2026-11-24T00:03:31Z"
+  },
+  {
+   "agent": "sari",
+   "level": "ok",
+   "text": "Tidak ada komentar baru yang belum direspons di YouTube Studio; tidak ada draf balasan baru.",
+   "time": "2026-11-24T00:03:31Z"
+  },
+  {
+   "agent": "dimas",
+   "level": "ok",
+   "queue": 9,
+   "text": "1 video diproses: profil Coach Appy medali emas Porprov (IG_DgEeKSmtPJo), dijadwalkan 3 Des 18.00 status Siap; ada suara, cek klaim.",
+   "time": "2026-11-23T23:19:21Z"
+  },
+  {
+   "agent": "gita",
+   "dataTime": "2026-11-24T02:51:57.359104+08:00",
+   "kpi": {
+    "subs": 20,
+    "views": 3537
+   },
+   "level": "ok",
+   "text": "Run #8 success; 20 subscriber, 3537 penayangan",
+   "time": "2026-11-23T23:17:39Z"
+  },
+  {
+   "agent": "sari",
+   "level": "ok",
+   "text": "Tidak ada komentar baru (filter Belum direspons kosong); tidak ada draf baru.",
+   "time": "2026-11-23T23:17:39Z"
+  },
+  {
+   "agent": "rani",
+   "level": "ok",
+   "text": "Tidak ada Reels baru di @storygym.official; slot Shorts 7 hari ke depan sudah penuh (7/7), jadi tidak ada yang diunduh.",
+   "time": "2026-11-23T23:17:31Z"
+  },
+  {
+   "agent": "gita",
+   "dataTime": "2026-11-23T08:50:03Z",
+   "kpi": {
+    "subs": 20,
+    "views": 3360
+   },
+   "level": "ok",
+   "text": "Run #6 success; 20 subscriber, 3.360 penayangan.",
+   "time": "2026-11-23T08:50:14Z"
+  },
+  {
+   "agent": "rani",
+   "level": "ok",
+   "text": "Uji coba: 1 Reels baru diambil (DgEeKSmtPJo, Coach Apryawan medali emas Porprov). Siap diproses Dimas malam ini.",
+   "time": "2026-11-23T08:46:30Z"
+  },
+  {
+   "agent": "bayu",
+   "level": "warn",
+   "queue": 8,
+   "text": "1 Shorts terjadwal (Squat, 24 Nov 18.00). 8 tertunda karena batas upload harian YouTube; lanjut besok.",
+   "time": "2026-11-23T08:45:00Z"
+  },
+  {
+   "agent": "dimas",
+   "level": "ok",
+   "queue": 8,
+   "text": "Batch 2 diproses (10 Reels): 9 siap tayang 24 Nov-2 Des, 1 disimpan untuk Ramadhan. Cadangan musik saja tersedia.",
+   "time": "2026-11-23T08:25:00Z"
+  },
+  {
+   "agent": "sari",
+   "level": "ok",
+   "text": "Tidak ada komentar baru. Komentar @migoswara di Plot Twist sudah dibalas.",
+   "time": "2026-11-23T08:02:36Z"
+  }
+ ]
+}
