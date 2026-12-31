@@ -1,11 +1,11 @@
 {
- "updated": "31 Dec 2026, 07.49 WITA",
- "updatedIso": "2026-12-31T07:49:26.651689+08:00",
+ "updated": "31 Dec 2026, 13.05 WITA",
+ "updatedIso": "2026-12-31T13:05:54.161013+08:00",
  "channel": {
   "title": "Story Gym",
   "subscribers": 35,
-  "views": 14232,
-  "videos": 20
+  "views": 14283,
+  "videos": 21
  },
  "videos": [
   {
@@ -146,7 +146,7 @@
    "published": "2026-11-30T10:00:29Z",
    "seconds": 69,
    "short": true,
-   "views": 302,
+   "views": 303,
    "likes": 4,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/NoodeDCGHeo"
@@ -223,10 +223,21 @@
    "published": "2026-12-30T10:00:32Z",
    "seconds": 69,
    "short": true,
-   "views": 66,
+   "views": 68,
    "likes": 0,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/LTQIbcvxC0Y"
+  },
+  {
+   "id": "rWk4zGRhA_s",
+   "title": "Sehari di Story Gym Makassar, Kamu Tim Latihan Apa? 💪",
+   "published": "2026-12-31T04:00:30Z",
+   "seconds": 36,
+   "short": true,
+   "views": 48,
+   "likes": 0,
+   "comments": 0,
+   "url": "https://www.youtube.com/shorts/rWk4zGRhA_s"
   }
  ],
  "comments": [
