@@ -1,11 +1,11 @@
 {
- "updated": "31 Dec 2026, 13.05 WITA",
- "updatedIso": "2026-12-31T13:05:54.161013+08:00",
+ "updated": "31 Dec 2026, 21.55 WITA",
+ "updatedIso": "2026-12-31T21:55:22.734587+08:00",
  "channel": {
   "title": "Story Gym",
   "subscribers": 35,
-  "views": 14283,
-  "videos": 21
+  "views": 14421,
+  "videos": 22
  },
  "videos": [
   {
@@ -152,6 +152,17 @@
    "url": "https://www.youtube.com/shorts/NoodeDCGHeo"
   },
   {
+   "id": "rWk4zGRhA_s",
+   "title": "Sehari di Story Gym Makassar, Kamu Tim Latihan Apa? 💪",
+   "published": "2026-12-31T04:00:30Z",
+   "seconds": 36,
+   "short": true,
+   "views": 179,
+   "likes": 1,
+   "comments": 0,
+   "url": "https://www.youtube.com/shorts/rWk4zGRhA_s"
+  },
+  {
    "id": "JUk_pa2fZKg",
    "title": "Leg Day Routine untuk Pemula bareng Coach Ilman 🦵🔥",
    "published": "2026-11-28T10:00:37Z",
@@ -179,7 +190,7 @@
    "published": "2026-12-02T10:00:17Z",
    "seconds": 107,
    "short": true,
-   "views": 117,
+   "views": 118,
    "likes": 2,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/gLyLA04Ek0I"
@@ -223,21 +234,21 @@
    "published": "2026-12-30T10:00:32Z",
    "seconds": 69,
    "short": true,
-   "views": 68,
+   "views": 74,
    "likes": 0,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/LTQIbcvxC0Y"
   },
   {
-   "id": "rWk4zGRhA_s",
-   "title": "Sehari di Story Gym Makassar, Kamu Tim Latihan Apa? 💪",
-   "published": "2026-12-31T04:00:30Z",
-   "seconds": 36,
+   "id": "k_txL-5irwA",
+   "title": "POV: Kamu Minder Mulai Gym karena Masih Pemula 🥲",
+   "published": "2026-12-31T10:00:03Z",
+   "seconds": 57,
    "short": true,
-   "views": 48,
+   "views": 0,
    "likes": 0,
    "comments": 0,
-   "url": "https://www.youtube.com/shorts/rWk4zGRhA_s"
+   "url": "https://www.youtube.com/shorts/k_txL-5irwA"
   }
  ],
  "comments": [
