@@ -1,11 +1,11 @@
 {
- "updated": "01 Jan 2027, 07.10 WITA",
- "updatedIso": "2027-01-01T07:10:53.193484+08:00",
+ "updated": "01 Jan 2027, 13.29 WITA",
+ "updatedIso": "2027-01-01T13:29:41.379830+08:00",
  "channel": {
   "title": "Story Gym",
-  "subscribers": 35,
-  "views": 14426,
-  "videos": 22
+  "subscribers": 36,
+  "views": 14619,
+  "videos": 23
  },
  "videos": [
   {
@@ -14,7 +14,7 @@
    "published": "2026-11-23T03:09:58Z",
    "seconds": 53,
    "short": true,
-   "views": 1504,
+   "views": 1508,
    "likes": 20,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/mU2DdcmQNro"
@@ -146,10 +146,21 @@
    "published": "2026-11-30T10:00:29Z",
    "seconds": 69,
    "short": true,
-   "views": 303,
+   "views": 304,
    "likes": 4,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/NoodeDCGHeo"
+  },
+  {
+   "id": "XKVa4DPZEY4",
+   "title": "Semangat Gym Cepat Hilang? 4 Cara Konsisten untuk Pemula 🔥",
+   "published": "2027-01-01T04:00:00Z",
+   "seconds": 37,
+   "short": true,
+   "views": 187,
+   "likes": 3,
+   "comments": 0,
+   "url": "https://www.youtube.com/shorts/XKVa4DPZEY4"
   },
   {
    "id": "rWk4zGRhA_s",
@@ -157,7 +168,7 @@
    "published": "2026-12-31T04:00:30Z",
    "seconds": 36,
    "short": true,
-   "views": 179,
+   "views": 180,
    "likes": 1,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/rWk4zGRhA_s"
