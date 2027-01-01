@@ -1,11 +1,11 @@
 {
- "updated": "01 Jan 2027, 13.29 WITA",
- "updatedIso": "2027-01-01T13:29:41.379830+08:00",
+ "updated": "01 Jan 2027, 22.31 WITA",
+ "updatedIso": "2027-01-01T22:31:58.217312+08:00",
  "channel": {
   "title": "Story Gym",
   "subscribers": 36,
-  "views": 14619,
-  "videos": 23
+  "views": 14977,
+  "videos": 24
  },
  "videos": [
   {
@@ -14,7 +14,7 @@
    "published": "2026-11-23T03:09:58Z",
    "seconds": 53,
    "short": true,
-   "views": 1508,
+   "views": 1512,
    "likes": 20,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/mU2DdcmQNro"
@@ -91,7 +91,7 @@
    "published": "2026-11-23T03:12:42Z",
    "seconds": 40,
    "short": true,
-   "views": 986,
+   "views": 987,
    "likes": 13,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/L1ja-siMfY8"
@@ -141,6 +141,17 @@
    "url": "https://www.youtube.com/shorts/SG2hVU1JtNY"
   },
   {
+   "id": "XKVa4DPZEY4",
+   "title": "Semangat Gym Cepat Hilang? 4 Cara Konsisten untuk Pemula 🔥",
+   "published": "2027-01-01T04:00:00Z",
+   "seconds": 37,
+   "short": true,
+   "views": 538,
+   "likes": 4,
+   "comments": 0,
+   "url": "https://www.youtube.com/shorts/XKVa4DPZEY4"
+  },
+  {
    "id": "NoodeDCGHeo",
    "title": "Sering Lemas Pas Gym? Bisa Jadi Ini Penyebabnya",
    "published": "2026-11-30T10:00:29Z",
@@ -150,17 +161,6 @@
    "likes": 4,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/NoodeDCGHeo"
-  },
-  {
-   "id": "XKVa4DPZEY4",
-   "title": "Semangat Gym Cepat Hilang? 4 Cara Konsisten untuk Pemula 🔥",
-   "published": "2027-01-01T04:00:00Z",
-   "seconds": 37,
-   "short": true,
-   "views": 187,
-   "likes": 3,
-   "comments": 0,
-   "url": "https://www.youtube.com/shorts/XKVa4DPZEY4"
   },
   {
    "id": "rWk4zGRhA_s",
@@ -245,10 +245,21 @@
    "published": "2026-12-30T10:00:32Z",
    "seconds": 69,
    "short": true,
-   "views": 76,
+   "views": 77,
    "likes": 0,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/LTQIbcvxC0Y"
+  },
+  {
+   "id": "xgX_dvCH0OU",
+   "title": "Mulai Gym Tahun Ini? Cek Paket Member Story Gym 🔥",
+   "published": "2027-01-01T10:00:18Z",
+   "seconds": 67,
+   "short": true,
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "url": "https://www.youtube.com/shorts/xgX_dvCH0OU"
   },
   {
    "id": "k_txL-5irwA",
