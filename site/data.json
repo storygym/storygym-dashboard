@@ -1,11 +1,11 @@
 {
- "updated": "02 Jan 2027, 12.56 WITA",
- "updatedIso": "2027-01-02T12:56:09.147388+08:00",
+ "updated": "02 Jan 2027, 21.03 WITA",
+ "updatedIso": "2027-01-02T21:03:09.597398+08:00",
  "channel": {
   "title": "Story Gym",
-  "subscribers": 36,
-  "views": 15253,
-  "videos": 24
+  "subscribers": 37,
+  "views": 15568,
+  "videos": 25
  },
  "videos": [
   {
@@ -14,7 +14,7 @@
    "published": "2026-11-23T03:09:58Z",
    "seconds": 53,
    "short": true,
-   "views": 1517,
+   "views": 1519,
    "likes": 20,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/mU2DdcmQNro"
@@ -102,8 +102,8 @@
    "published": "2027-01-01T04:00:00Z",
    "seconds": 37,
    "short": true,
-   "views": 808,
-   "likes": 6,
+   "views": 926,
+   "likes": 7,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/XKVa4DPZEY4"
   },
@@ -161,6 +161,17 @@
    "likes": 4,
    "comments": 0,
    "url": "https://www.youtube.com/shorts/NoodeDCGHeo"
+  },
+  {
+   "id": "jtyOYI54Xmc",
+   "title": "Full Body Workout untuk Pemula, Cuma 4 Gerakan! 🏋️",
+   "published": "2027-01-02T10:00:07Z",
+   "seconds": 50,
+   "short": true,
+   "views": 195,
+   "likes": 1,
+   "comments": 0,
+   "url": "https://www.youtube.com/shorts/jtyOYI54Xmc"
   },
   {
    "id": "rWk4zGRhA_s",
